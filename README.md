@@ -24,6 +24,11 @@
 ### apache/gravitino
 - distribution이 없을 때 CLI 출력이 어색하게 나오던 문제 개선
 	- Issue [#8730](https://github.com/apache/gravitino/issues/8730) · PR [#9066](https://github.com/apache/gravitino/pull/9066)
+## Education
+| 교육 | 기간 |
+|---|---|
+| SSAFY 16기 (삼성 청년 SW·AI 아카데미) | 2026.07 ~ |
+| 구름톤 DEEP DIVE 백엔드 3회차 (kakao x goorm) | 2025.02 ~ 2025.09 |
 ## Certificates
 | 자격증 | 취득 |
 |---|---|
