@@ -12,6 +12,7 @@
 ### FasterXML/jackson-databind
 - `DefaultTyping.NON_FINAL_AND_RECORDS` 옵션 제안 및 구현 (Jackson 3.1 반영)
 	- Issue [#5223](https://github.com/FasterXML/jackson-databind/issues/5223#issuecomment-3842480034) · PR [#5645](https://github.com/FasterXML/jackson-databind/pull/5645)
+	- 관련문서: https://getupnote.com/share/notes/g8zMTHQ9QiYo7OZfXcpZXt0B49u1/01a2112d-9386-715f-bc9a-361221f5c925
 ### assertj/assertj
 - `ignoringCollectionOrder` 사용 시 기대값에 중복 요소가 있으면 실패해야 할 검증이 통과하던 버그 수정 (3.28.0)
 	- Issue [#4228](https://github.com/assertj/assertj/issues/4228) · PR [#4239](https://github.com/assertj/assertj/pull/4239)
